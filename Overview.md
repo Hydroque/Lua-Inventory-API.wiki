@@ -1,7 +1,7 @@
 # Lua-Inventory-API Overview
 
 ## Terminology
-The term **structure** refers to a function which creates a table managed by functions. Similar names are: Classes, structs, and objects. They will be used interchangeably.
+The term **structure** refers to a function which creates a table managed by functions. Similar names are: Classes, structs, and objects. They will be used interchangeably. **Package** refers to the git hub root's folders. Currently there are two builds: _Static Calls_ and _Procedural_. Each are born with their own code style. To find out more, visit some pages.
 
 ## Package Organization
 The main difference between the two packages are each are implemented with a certain design in mind. The _procedural_ package implements methods for each item and for each inventory, while _static_ offers functions to modify each item and inventory. While the latter has optimizations, the _procedural_ design can be seen in both packages in some structures.

@@ -12,11 +12,11 @@ The purpose of these classes were to group functions which modify their prefix n
 
 ### Inventory Util
 
-_Inventory_ **Add1D** - Inserts an item into an Inventory made in such fashion as _InventoryFactory.instance():as1D():Finalize()_. Arguments: _inventory_, _inp_ut_ item. Returns passed _inventory_.
+_Inventory_ **Add1D** - Inserts an item into an Inventory made in such fashion as **InventoryFactory.instance():as1D():Finalize()**. Arguments: _inventory_, _inp_ut_ item. Returns passed _inventory_.
 
 _Void_ **Fill1D** - Takes the item _contents_, clones it, and places it into every slot in the 1D _inventory_. If contents is a table, the existing table will be replaced. The size and length of _inventory_ is updated. Arguments: _inventory_, _contents_. Returns: void.
 
 _Void_ **Fill2D** - Like Fill2D, but for each row, each column is filled with _contents_, being _contents_ is an item. If _contents_ is a 2D table, the existing table will be replaced. The size and length of _inventory_ is updated. Arugments _inventory_, _contents_. Returns: void.
 
-_Table_ **Empty** - Replaces the old table reference by setting the _Contents_ of _inventory_ to a new table. Argmuents: _inventory_. Returns: The old, dereferenced from _inventory_.Contents table.
+_Table_ **Empty** - Replaces the old table reference by setting the _Contents_ of _inventory_ to a new table. Argmuents: _inventory_. Returns: The old, dereferenced from **_inventory_.Contents** table.
 

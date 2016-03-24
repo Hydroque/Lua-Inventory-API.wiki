@@ -1,1 +1,0 @@
-### Item Factory Class Overview

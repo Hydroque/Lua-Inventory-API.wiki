@@ -2,10 +2,6 @@
 
 The _static class_ package uniquely uses functions which modifies the two data structures: _Item_ and _Inventory_. While retaining all functionality, this package reduces the amount of new functions created during object instantiation. While you have to require two modules per module, the flow is smooth in that everything is uniform.
 
-## Test Class
-
-This is an overview of how functions would be implemented. It tries to demonstrate one singular way to involve each function. The files are not commented and reliance on the wiki is suggested. The API is fairly simple though.
-
 ## Util Classes
 
 The purpose of these classes were to group functions which modify their prefix names. For example, _InventoryUtil_ modifies objects instantiated from **InventoryFactory.instance():Finalize()**. Doing so, a lot of identical functions can be avoided being made. For example, making a 100x100 inventory would yield **100 * 100 * Function_Count**, along with the data.

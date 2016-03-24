@@ -1,12 +1,12 @@
 # Item Factory Class Overview
 
-The goal for _Item Factory_ is to addition on subsets of data. This allows _Items_ to be created without having unnecessary data, especially when the _data_ is saved per item. This is where _Static Calls_ package trumps _Procedural_ package. The _Static Class_ package owns methods which enable factors of an item. However, in procedural, for each item, new functions are created time and time again. 100x100 inventory would contain, for example, **100 * 100 * Function_Count**. This is not such a problem in 1D _Inventory_ structures.
+The goal for _Item Factory_ is to addition on subsets of data. This allows _Items_ to be created without having unnecessary data, especially when the _data_ is saved per _Item_. This is where _Static Calls_ package trumps _Procedural_ package. The _Static Class_ package owns methods which enable factors of an _Item_. However, in procedural, for each _item_, new functions are created time and time again. 100x100 inventory would contain, for example, **100 * 100 * Function_Count**. This is not such a problem in 1D _Inventory_ structures.
 
 You will need an instance to be created, which contains a bunch of functions which define how the final product will turn out, using _finalize_.
 
 ### Item Factory API 
 
-_Instance_ **instance** - Arguments: none. Creates an empty instance. Returns: created instance.
+_Instance_ **instance** - Arguments: none. Creates one empty instance. Returns: created instance.
 
 ### Instance API
 

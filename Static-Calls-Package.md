@@ -4,11 +4,11 @@ The _static class_ package uniquely uses functions which modifies the two data s
 
 ## Test Class
 
-This is an overview of how functions would be implemented. It tries to demonstrate one singular way to involve each function. The files are not commented and reliance on the wiki is suggested.
+This is an overview of how functions would be implemented. It tries to demonstrate one singular way to involve each function. The files are not commented and reliance on the wiki is suggested. The API is fairly simple though.
 
 ## Util Classes
 
-The purpose of these classes were to group functions which modify their prefix names. For example, _InventoryUtil_ modifies objects instantiated from **InventoryFactory.instance():Finalize()**. Doing so, a lot of identical functions can be avoided being made. For example, making a 100x100 inventory would yield _100 * 100 * Function_Count_, along with the data.
+The purpose of these classes were to group functions which modify their prefix names. For example, _InventoryUtil_ modifies objects instantiated from **InventoryFactory.instance():Finalize()**. Doing so, a lot of identical functions can be avoided being made. For example, making a 100x100 inventory would yield **100 * 100 * Function_Count**, along with the data.
 
 ### Inventory Util
 
